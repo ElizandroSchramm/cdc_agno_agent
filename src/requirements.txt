@@ -1,0 +1,7 @@
+agno
+psycopg[binary]
+google-genai
+openai
+sqlalchemy
+pgvector
+pypdf
