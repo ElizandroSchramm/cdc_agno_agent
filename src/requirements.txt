@@ -5,3 +5,8 @@ openai
 sqlalchemy
 pgvector
 pypdf
+faiss-cpu
+numpy
+requests
+python-dotenv
+pytest

@@ -1,0 +1,44 @@
+# Configuração do projeto ReclamAI
+
+[tool.poetry]
+name = "reclamai-agno"
+version = "0.1.0"
+description = "Agente de Defesa do Consumidor usando Agno Framework"
+authors = ["ReclamAI Team"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+agno = "*"
+psycopg = {extras = ["binary"], version = "*"}
+google-genai = "*"
+openai = "*"
+sqlalchemy = "*"
+pgvector = "*"
+pypdf = "*"
+faiss-cpu = "*"
+numpy = "*"
+requests = "*"
+python-dotenv = "*"
+pytest = "*"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "*"
+black = "*"
+flake8 = "*"
+mypy = "*"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.black]
+line-length = 88
+target-version = ['py38']
+
+[tool.mypy]
+python_version = "3.8"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
