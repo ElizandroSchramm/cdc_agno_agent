@@ -69,7 +69,7 @@ def calculate_deadline(days: int = 10) -> str:
 
 def generate_case_id() -> str:
     """Gera ID único para caso"""
-    return f"CASE_{datetime.now().strftime('%Y%m%d')}_{str(uuid.uuid4())[:8].upper()}"
+    return f"{datetime.now().strftime('%Y%m%d')}_{str(uuid.uuid4())[:8].upper()}"
 
 def sanitize_text(text: str) -> str:
     """Remove caracteres problemáticos do texto"""

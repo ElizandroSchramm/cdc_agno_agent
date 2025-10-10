@@ -67,3 +67,4 @@ Thumbs.db
 # Configurações específicas
 config.local.py
 secrets.py
+config.env.example
